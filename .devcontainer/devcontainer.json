@@ -1,0 +1,26 @@
+{
+    "name": "FastAPI Firestore - Dev Container",
+    "build": {
+        "dockerfile": "Dockerfile",
+        "context": ".."
+    },
+    "customizations": {
+        "vscode": {
+            "settings": {
+                "python.defaultInterpreterPath": "/usr/local/bin/python3",
+                "terminal.integrated.shell.linux": "/bin/bash"
+            },
+            "extensions": [
+                "ms-python.python",
+                "ms-python.vscode-pylance",
+                "ms-azuretools.vscode-docker"
+            ]
+        }
+    },
+    "postCreateCommand": "python -m pip install --upgrade pip && python -m pip install -r requirements.txt || pip install -r requirements.txt",
+    "forwardPorts": [8000],
+    "mounts": [
+        "source=${localWorkspaceFolder}/serviceAccountKey.json,target=/workspace/serviceAccountKey.json,type=bind,consistency=cached"
+    ],
+    "remoteUser": "vscode"
+}

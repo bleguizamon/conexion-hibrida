@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+serviceAccountKey.json
+.devcontainer/.devcontainer.env

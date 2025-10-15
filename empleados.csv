@@ -1,0 +1,21 @@
+soporte,apellido,cargo,correo,departamento,fechaIngreso,idEmpleado,nombre,salario,telefono
+activo,Moreno,Soporte Técnico,paula.moreno@empresa.com,Soporte,2023-02-18,EMP010,Andrés,2800000,3184561230
+activo,Torres,Administrador de BD,valentina.torres@empresa.com,Tecnología,2020-05-30,EMP011,Valentina,4700000,3007778899
+activo,Ruiz,Desarrollador Backend,carlos.ruiz@empresa.com,Seguridad,2022-09-12,EMP012,Carlos,5000000,3006667788
+activo,Gómez,Desarrollador Backend,carlos.gomez@empresa.com,Tecnología,2021-11-01,EMP013,Carlos,4200000,3109876543
+activo,Pérez,Gerente de Proyecto,luis.perez@empresa.com,Gestión,2021-08-15,EMP014,Luis,5500000,3005556677
+activo,Fernández,Tester QA,laura.fernandez@empresa.com,Calidad,2023-01-05,EMP015,Laura,2900000,3004445566
+activo,Fernandez,Diseñador UX,pedro.fernandez@empresa.com,Diseño,2021-11-20,EMP016,Pedro,3100000,3003334455
+activo,Lopez,Diseñadora UX,mariana.lopez@empresa.com,Tecnología,2022-06-10,EMP017,Mariana,3100000,3002223344
+activo,Gómez,QA Tester,ana.gomez@empresa.com,Tecnología,2022-04-01,EMP018,Ana,3600000,3001112233
+activo,Martínez,Analista de Datos,laura.martinez@empresa.com,Tecnología,2022-03-15,EMP019,Laura,3500000,3004567890
+activo,Sánchez,Soporte Técnico,javier.sanchez@empresa.com,Soporte,2023-01-10,EMP020,Javier,2800000,3189876543
+activo,Ramírez,Desarrollador Frontend,andrea.ramirez@empresa.com,Tecnología,2021-05-22,EMP021,Andrea,4000000,3001234567
+activo,Vargas,Administrador de Sistemas,miguel.vargas@empresa.com,TI,2020-11-18,EMP022,Miguel,4500000,3002345678
+activo,Cano,Gerente de Proyecto,sandra.cano@empresa.com,Gestión,2021-07-30,EMP023,Sandra,5500000,3003456789
+activo,Ruiz,Analista de Datos,fernando.ruiz@empresa.com,Tecnología,2022-02-20,EMP024,Fernando,3600000,3004561234
+activo,Castro,Tester QA,daniela.castro@empresa.com,Calidad,2023-03-01,EMP025,Daniela,2900000,3005678901
+activo,Morales,Diseñador UX,laura.morales@empresa.com,Diseño,2021-12-15,EMP026,Laura,3100000,3006789012
+activo,Ortiz,Desarrollador Backend,juan.ortiz@empresa.com,Seguridad,2022-08-10,EMP027,Juan,4800000,3007890123
+activo,Jiménez,Administrador de BD,sofia.jimenez@empresa.com,Tecnología,2020-09-05,EMP028,Sofía,4700000,3008901234
+activo,Rojas,Soporte Técnico,carlos.rojas@empresa.com,Soporte,2023-04-12,EMP029,Carlos,2800000,3189012345
